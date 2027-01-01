@@ -1,0 +1,8 @@
+{
+  "description": "ExamDoom: Narula Institute of Technology exam revision for the whole college \u2014 B.Tech all branches and semesters, M.Tech, Diploma, MCA, BCA, BBA \u2014 with countdown, revision sheets, PYQs, official syllabus and lab viva.",
+  "entry": "client/dist/index.html",
+  "name": "ExamDoom",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "lastdaypadhai-glass"
+}
